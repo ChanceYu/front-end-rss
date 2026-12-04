@@ -1,10 +1,12 @@
-:alarm_clock: 更新时间: 2026-12-02 13:24:30。[文章来源](/README.md)、[文章分类](/TAGS.md)
+:alarm_clock: 更新时间: 2026-12-04 14:28:19。[文章来源](/README.md)、[文章分类](/TAGS.md)
 
 ## 其它
 
 
 
 
+- [2026-12-04-科技爱好者周刊（第-422-期）：Anthropic-员工如何看待-AI](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html) 
+- [2026-12-03-Why-Node's-event-loop-monitor-can-miss-a-3-second-stall](https://nodeweekly.com/issues/650) 
 - [2026-12-01-A-month-with-JavaScript-off-by-default](https://javascriptweekly.com/issues/813) 
 - [2026-11-27-科技爱好者周刊（第-421-期）：AI-的疯狂造富](http://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html) 
 - [2026-11-27-第一次使用AI-+-Figma-MCP开发网页小结](https://www.zhangxinxu.com/wordpress/2026/11/ai-figma-mcp/) 

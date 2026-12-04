@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-02T05:24:30.611Z</updated>
+    <updated>2026-12-04T06:28:20.391Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -14,6 +14,20 @@
     <subtitle>订阅最新热门前端技术文章</subtitle>
     <icon>https://fed.chanceyu.com/static/favicon.ico</icon>
     <rights>All rights reserved 2026 by ChaneYu</rights>
+    <entry>
+        <title type="html"><![CDATA[科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI]]></title>
+        <id>http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html</id>
+        <link href="http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html"/>
+        <updated>2026-12-04T00:00:00.000Z</updated>
+        <published>2026-12-04T00:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Why Node's event loop monitor can miss a 3-second stall]]></title>
+        <id>https://nodeweekly.com/issues/650</id>
+        <link href="https://nodeweekly.com/issues/650"/>
+        <updated>2026-12-03T00:00:00.000Z</updated>
+        <published>2026-12-03T00:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[A month with JavaScript off by default]]></title>
         <id>https://javascriptweekly.com/issues/813</id>
@@ -347,20 +361,6 @@
         <title type="html"><![CDATA[Vite+ 1.0 发布，从 Node.js 到构建测试，一个 vp 统一管理]]></title>
         <id>http://mp.weixin.qq.com/s?__biz=MzIyNDU2NTc5Mw==&amp;mid=2247525001&amp;idx=1&amp;sn=452c77c1ce87d4f2be60f566d854d004&amp;chksm=e99ac94eb2c36c1bfe353c60a9250cfdd1aecf757b8d36a734a9cb8105ce458f6e4041444bd7&amp;scene=0#rd</id>
         <link href="http://mp.weixin.qq.com/s?__biz=MzIyNDU2NTc5Mw==&amp;mid=2247525001&amp;idx=1&amp;sn=452c77c1ce87d4f2be60f566d854d004&amp;chksm=e99ac94eb2c36c1bfe353c60a9250cfdd1aecf757b8d36a734a9cb8105ce458f6e4041444bd7&amp;scene=0#rd"/>
-        <updated>2026-09-29T00:00:00.000Z</updated>
-        <published>2026-09-29T00:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[独家：CSS背景色单方向扩展技术]]></title>
-        <id>https://www.zhangxinxu.com/wordpress/2026/09/css-background-extend/</id>
-        <link href="https://www.zhangxinxu.com/wordpress/2026/09/css-background-extend/"/>
-        <updated>2026-09-29T00:00:00.000Z</updated>
-        <published>2026-09-29T00:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A-ha's Take on Me, recreated in pure JavaScript]]></title>
-        <id>https://javascriptweekly.com/issues/804</id>
-        <link href="https://javascriptweekly.com/issues/804"/>
         <updated>2026-09-29T00:00:00.000Z</updated>
         <published>2026-09-29T00:00:00.000Z</published>
     </entry>
