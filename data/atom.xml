@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-04T06:28:20.391Z</updated>
+    <updated>2026-12-08T12:29:38.121Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -14,6 +14,13 @@
     <subtitle>订阅最新热门前端技术文章</subtitle>
     <icon>https://fed.chanceyu.com/static/favicon.ico</icon>
     <rights>All rights reserved 2026 by ChaneYu</rights>
+    <entry>
+        <title type="html"><![CDATA[Loading Lazy懒加载终于可以用在音视频上啦]]></title>
+        <id>https://www.zhangxinxu.com/wordpress/2026/12/loading-lazy-video-audio/</id>
+        <link href="https://www.zhangxinxu.com/wordpress/2026/12/loading-lazy-video-audio/"/>
+        <updated>2026-12-08T00:00:00.000Z</updated>
+        <published>2026-12-08T00:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI]]></title>
         <id>http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html</id>
@@ -356,12 +363,5 @@
         <link href="https://www.zhangxinxu.com/wordpress/2026/09/scroll-axis-lock-none/"/>
         <updated>2026-09-30T00:00:00.000Z</updated>
         <published>2026-09-30T00:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Vite+ 1.0 发布，从 Node.js 到构建测试，一个 vp 统一管理]]></title>
-        <id>http://mp.weixin.qq.com/s?__biz=MzIyNDU2NTc5Mw==&amp;mid=2247525001&amp;idx=1&amp;sn=452c77c1ce87d4f2be60f566d854d004&amp;chksm=e99ac94eb2c36c1bfe353c60a9250cfdd1aecf757b8d36a734a9cb8105ce458f6e4041444bd7&amp;scene=0#rd</id>
-        <link href="http://mp.weixin.qq.com/s?__biz=MzIyNDU2NTc5Mw==&amp;mid=2247525001&amp;idx=1&amp;sn=452c77c1ce87d4f2be60f566d854d004&amp;chksm=e99ac94eb2c36c1bfe353c60a9250cfdd1aecf757b8d36a734a9cb8105ce458f6e4041444bd7&amp;scene=0#rd"/>
-        <updated>2026-09-29T00:00:00.000Z</updated>
-        <published>2026-09-29T00:00:00.000Z</published>
     </entry>
 </feed>
