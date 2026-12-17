@@ -1,10 +1,11 @@
-:alarm_clock: 更新时间: 2026-12-16 14:49:18。[文章来源](/README.md)、[文章分类](/TAGS.md)
+:alarm_clock: 更新时间: 2026-12-17 22:42:20。[文章来源](/README.md)、[文章分类](/TAGS.md)
 
 ## 其它
 
 
 
 
+- [2026-12-17-What-happened-to-Node-in-2026](https://nodeweekly.com/issues/652) 
 - [2026-12-15-查漏补缺，今日学习CacheStorage和navigator.storage](https://www.zhangxinxu.com/wordpress/2026/12/cachestorage-navigator-storage/) 
 - [2026-12-15-Vite-finally-beats-webpack-in-the-State-of-JS](https://javascriptweekly.com/issues/815) 
 - [2026-12-11-科技爱好者周刊（第-423-期）：密码学发生了什么事](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html) 

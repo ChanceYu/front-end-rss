@@ -1,6 +1,6 @@
 > 提示：只是根据文章标题简单匹配分类
 
-:alarm_clock: 更新时间: 2026-12-16 14:49:18。[文章来源](/README.md)
+:alarm_clock: 更新时间: 2026-12-17 22:42:20。[文章来源](/README.md)
 
 ## 文章分类
 
@@ -170,6 +170,7 @@
 
 
 
+- [【Node-Weekly】What-happened-to-Node-in-2026](https://nodeweekly.com/issues/652)
 - [【Node-Weekly】A-proposal-that-could-double-Node-HTTP-server-throughput](https://nodeweekly.com/issues/651)
 - [【Node-Weekly】Why-Node's-event-loop-monitor-can-miss-a-3-second-stall](https://nodeweekly.com/issues/650)
 - [【Node-Weekly】node:sqlite-marked-stable](https://nodeweekly.com/issues/649)
@@ -179,7 +180,6 @@
 - [【Node-Weekly】Node-27's-first-alpha-brings-breaking-changes](https://nodeweekly.com/issues/646)
 - [【Node-Weekly】Node-security-releases-to-fix-a-Brotli-flaw](https://nodeweekly.com/issues/645)&nbsp;&nbsp;[📖](https://fed.chanceyu.com?id=2088a56f5a2386c4309b02fe9c3500a1)
 - [【Nodejs技术栈】Bun-要自立门户？开发者：干脆改名-BunScript-吧！](http://mp.weixin.qq.com/s?__biz=MzIyNDU2NTc5Mw==&mid=2247525154&idx=1&sn=675598fc641178ff6c6aa05f7f1ca689&chksm=e9d6233eef288008d315e493569edde94a006d829f9793570fb174e0fb452578163e6c6029bd&scene=0#rd)&nbsp;&nbsp;[📖](https://fed.chanceyu.com?id=0b79389a38b83ae0cabfd75fa9121239)
-- [【Node-Weekly】The-NodeConf-EU-2026-talks-are-online](https://nodeweekly.com/issues/644)&nbsp;&nbsp;[📖](https://fed.chanceyu.com?id=fd5bc82c1dc918f831a04cbfbcb45efc)
 - [查看更多 >](/details/tags/nodejs.md)
 
 <div align="right"><a href="#文章分类">⬆&nbsp;返回顶部</a></div>
@@ -584,6 +584,7 @@
 
 
 
+- [【Node-Weekly】What-happened-to-Node-in-2026](https://nodeweekly.com/issues/652)
 - [【张鑫旭-鑫空间-鑫生活】查漏补缺，今日学习CacheStorage和navigator.storage](https://www.zhangxinxu.com/wordpress/2026/12/cachestorage-navigator-storage/)
 - [【JavaScript-Weekly】Vite-finally-beats-webpack-in-the-State-of-JS](https://javascriptweekly.com/issues/815)
 - [【阮一峰的网络日志】科技爱好者周刊（第-423-期）：密码学发生了什么事](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html)
@@ -593,7 +594,6 @@
 - [【阮一峰的网络日志】科技爱好者周刊（第-422-期）：Anthropic-员工如何看待-AI](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html)
 - [【Node-Weekly】Why-Node's-event-loop-monitor-can-miss-a-3-second-stall](https://nodeweekly.com/issues/650)
 - [【JavaScript-Weekly】A-month-with-JavaScript-off-by-default](https://javascriptweekly.com/issues/813)
-- [【阮一峰的网络日志】科技爱好者周刊（第-421-期）：AI-的疯狂造富](http://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html)
 - [查看更多 >](/details/tags/other.md)
 
 <div align="right"><a href="#文章分类">⬆&nbsp;返回顶部</a></div>
