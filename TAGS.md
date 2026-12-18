@@ -1,6 +1,6 @@
 > 提示：只是根据文章标题简单匹配分类
 
-:alarm_clock: 更新时间: 2026-12-17 22:42:20。[文章来源](/README.md)
+:alarm_clock: 更新时间: 2026-12-18 15:26:21。[文章来源](/README.md)
 
 ## 文章分类
 
@@ -584,6 +584,7 @@
 
 
 
+- [【阮一峰的网络日志】科技爱好者周刊（第-424-期）：Awesome-仓库不再-awesome](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html)
 - [【Node-Weekly】What-happened-to-Node-in-2026](https://nodeweekly.com/issues/652)
 - [【张鑫旭-鑫空间-鑫生活】查漏补缺，今日学习CacheStorage和navigator.storage](https://www.zhangxinxu.com/wordpress/2026/12/cachestorage-navigator-storage/)
 - [【JavaScript-Weekly】Vite-finally-beats-webpack-in-the-State-of-JS](https://javascriptweekly.com/issues/815)
@@ -593,7 +594,6 @@
 - [【JavaScript-Weekly】Why-ESLint-isn't-being-rewritten-in-Rust](https://javascriptweekly.com/issues/814)
 - [【阮一峰的网络日志】科技爱好者周刊（第-422-期）：Anthropic-员工如何看待-AI](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html)
 - [【Node-Weekly】Why-Node's-event-loop-monitor-can-miss-a-3-second-stall](https://nodeweekly.com/issues/650)
-- [【JavaScript-Weekly】A-month-with-JavaScript-off-by-default](https://javascriptweekly.com/issues/813)
 - [查看更多 >](/details/tags/other.md)
 
 <div align="right"><a href="#文章分类">⬆&nbsp;返回顶部</a></div>
