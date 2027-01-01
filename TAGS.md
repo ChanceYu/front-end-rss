@@ -1,6 +1,6 @@
 > 提示：只是根据文章标题简单匹配分类
 
-:alarm_clock: 更新时间: 2026-12-25 19:11:39。[文章来源](/README.md)
+:alarm_clock: 更新时间: 2027-01-01 22:02:49。[文章来源](/README.md)
 
 ## 文章分类
 
@@ -584,6 +584,7 @@
 
 
 
+- [【风痕·術&思】2026-年度总结-·-认识自己](https://fenghen.me/posts/2027/01/01/_2026-year-end-summary/)
 - [【阮一峰的网络日志】科技爱好者周刊（第-425-期）：数学末日](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html)
 - [【张鑫旭-鑫空间-鑫生活】苍天有眼，困扰了十几年的iOS键盘fixed定位问题终于有解了](https://www.zhangxinxu.com/wordpress/2026/12/interactive-widget-keyboard-inset-height/)
 - [【JavaScript-Weekly】Bun-1.5-compiles-JavaScript-to-machine-code](https://javascriptweekly.com/issues/816)
@@ -593,7 +594,6 @@
 - [【张鑫旭-鑫空间-鑫生活】查漏补缺，今日学习CacheStorage和navigator.storage](https://www.zhangxinxu.com/wordpress/2026/12/cachestorage-navigator-storage/)
 - [【JavaScript-Weekly】Vite-finally-beats-webpack-in-the-State-of-JS](https://javascriptweekly.com/issues/815)
 - [【阮一峰的网络日志】科技爱好者周刊（第-423-期）：密码学发生了什么事](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html)
-- [【Node-Weekly】A-proposal-that-could-double-Node-HTTP-server-throughput](https://nodeweekly.com/issues/651)
 - [查看更多 >](/details/tags/other.md)
 
 <div align="right"><a href="#文章分类">⬆&nbsp;返回顶部</a></div>
